@@ -119,8 +119,8 @@ for i, w in enumerate(kept):
         continue
     word = re.sub(r"[.,!]+$", "", w["text"]).upper()
     cid = f"cw{i:03d}"
-    low = ' style="top:1640px"' if w["seg"] in ("s1", "s2", "s3") else ""  # keep the checkout screen readable
-    cap_items.append(f'    <div id="{cid}" class="cw clip" data-start="{st}" data-duration="{fr(en - st)}" data-track-index="0"{low}>'
+    dk = " dk" if w["seg"] in ("s1", "s2", "s3") else ""  # over the white checkout screen: low, on a dark chip
+    cap_items.append(f'    <div id="{cid}" class="cw{dk} clip" data-start="{st}" data-duration="{fr(en - st)}" data-track-index="0">'
                      f'<span id="{cid}s">{html.escape(word)}</span></div>')
     cap_js.append(f'    tl.fromTo("#{cid}s", {{ opacity: 0, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }}, {st});')
 
@@ -299,6 +299,8 @@ write("captions.html", scene("captions", f"""
     .cw {{ position: absolute; left: 0; width: 1080px; top: 1250px; text-align: center; }}
     .cw span {{ display: inline-block; font-family: "Archivo Black", var(--font-ui); font-size: 62px; color: #fff; text-transform: uppercase;
       letter-spacing: .01em; -webkit-text-stroke: 2px rgba(0,0,0,.55); paint-order: stroke fill; text-shadow: 0 3px 0 rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.6); }}
+    .cw.dk {{ top: 1600px; }}
+    .cw.dk span {{ padding: 8px 26px 10px; border-radius: 18px; background: rgba(17,17,17,.86); text-shadow: none; -webkit-text-stroke: 0; }}
 """, "\n".join(cap_items), "\n".join(cap_js)))
 
 # ---------------------------------------------------------------- index
@@ -310,14 +312,17 @@ VIP_IN, VIP_OUT = vip0 - 0.1, end("v1")
 cutaway = (f'      <video id="vipcut" class="clip" src="assets/vip.mp4" data-start="{fr(VIP_IN)}" data-duration="{fr(VIP_OUT - VIP_IN)}" '
            f'data-media-start="1.5" data-track-index="8" muted playsinline style="position:absolute;left:0;top:-130px;width:1080px;height:2367px;object-fit:cover;object-position:50% 0%;z-index:8"></video>')
 # clear close-up of the checkout screen replaces the blown-out phone shots (his voice stays from the main take)
-CK_END = 11.8
-B2_MEDIA = 5.9
-b1 = (st_("s1"), end("s1") - st_("s1"), 0.3)
+CK_END = 12.45  # screen recording of the checkout (silent); his voice stays from the main take
+B2_MEDIA = 7.0   # skip ahead so the payment summary is up while he reads the total
+b1 = (st_("s1"), end("s1") - st_("s1"), 0.0)
 b2 = (st_("s2"), CK_END - B2_MEDIA, B2_MEDIA)
-b3 = (fr(b2[0] + b2[1]), end("s3") - fr(b2[0] + b2[1]), CK_END - (end("s3") - fr(b2[0] + b2[1])))
-for i, (t0, d, m) in enumerate((b1, b2, b3)):
+hold0 = fr(b2[0] + b2[1])
+for i, (t0, d, m) in enumerate((b1, b2)):
     cutaway += (f'\n      <video id="ck{i + 1}" class="clip ck" src="assets/checkout.mp4" data-start="{fr(t0)}" data-duration="{fr(d)}" '
                 f'data-media-start="{round(m, 3)}" data-track-index="7" muted playsinline></video>')
+# hold the summary screen (last frame) to the end of the checkout part
+cutaway += (f'\n      <img id="ck3" class="clip ck" src="assets/img/checkout-summary.jpg" alt="" data-start="{hold0}" '
+            f'data-duration="{fr(end("s3") - hold0)}" data-track-index="7"/>')
 cam.append(f'      tl.fromTo(".ck", {{ scale: 1.0 }}, {{ scale: 1.05, duration: {fr(end("s3") - st_("s1"))}, ease: "none", immediateRender: false }}, {st_("s1")});')
 
 FLASH = [(f"flash{i + 1}", st_(sid)) for i, sid in enumerate(["s1", "y1a", "v2", "z1", "c1"])]
@@ -373,7 +378,7 @@ open(os.path.join(P, "index.html"), "w").write(f"""<!doctype html>
       #root {{ position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--ground); }}
       #cam {{ position: absolute; inset: 0; transform-origin: 50% 45%; }}
       #cam video {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }}
-      .ck {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; z-index: 1; transform-origin: 50% 40%; }}
+      .ck {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; object-position: 50% 100%; z-index: 1; transform-origin: 50% 60%; }}
     </style>
   </head>
   <body>
