@@ -119,7 +119,8 @@ for i, w in enumerate(kept):
         continue
     word = re.sub(r"[.,!]+$", "", w["text"]).upper()
     cid = f"cw{i:03d}"
-    cap_items.append(f'    <div id="{cid}" class="cw clip" data-start="{st}" data-duration="{fr(en - st)}" data-track-index="0">'
+    low = ' style="top:1640px"' if w["seg"] in ("s1", "s2", "s3") else ""  # keep the checkout screen readable
+    cap_items.append(f'    <div id="{cid}" class="cw clip" data-start="{st}" data-duration="{fr(en - st)}" data-track-index="0"{low}>'
                      f'<span id="{cid}s">{html.escape(word)}</span></div>')
     cap_js.append(f'    tl.fromTo("#{cid}s", {{ opacity: 0, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.08, ease: "power2.out" }}, {st});')
 
@@ -254,19 +255,19 @@ ship_rows = (f'<div class="hd">{TRUCK}<span style="color:#fff;font-weight:800">P
              f'<span>Dengan Shopee<span style="color:#ee4d2d">VIP</span></span><span style="font-family:var(--font-num);font-size:44px;color:var(--ok)">FREE</span></div>'
              f'<div id="sh-r2" style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:32px;font-weight:700;color:var(--muted)">'
              f'<span>Tanpa VIP</span><span style="font-family:var(--font-num);font-size:44px;color:#ff6b5a">+RM5</span></div>')
-sh0 = st_("s1") + 0.05
+sh0 = W("s1", 10.16) - 0.1
 price_rows = (f'<div class="hd"><span style="color:#fff;font-weight:800">Total checkout</span></div>'
               f'<div id="pr-r1" style="display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:32px;font-weight:700;color:var(--muted)">'
               f'<span>Harga asal</span><span style="font-family:var(--font-num);font-size:48px;text-decoration:line-through;text-decoration-color:#ff6b5a">RM49.00</span></div>'
               f'<div id="pr-r2" style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:32px;font-weight:800">'
               f'<span>Hampa bayar</span><span class="big" style="font-size:84px;margin:0">RM26.89</span></div>'
-              f'<div id="pr-r3" style="margin-top:10px;text-align:center"><span class="pill" style="background:var(--ok);color:#fff;font-size:32px">JIMAT RM22.11!</span></div>')
-pr0 = st_("s2") + 0.05
+              f'<div id="pr-r3" style="margin-top:10px;text-align:center"><span class="pill" style="background:var(--ok);color:#fff;font-size:32px">JIMAT RM27.01!</span></div>')
+pr0 = W("s2", 18.46) - 0.1
 build_scene("checkout", [
     (clip("sh", sh0, end("s1") - sh0, ship_rows, cls="widget", style="top:250px"),
-     "\n".join([fade_in("#sh", sh0, y=-20), reveal_rows("sh", [("sh-r1", W("s1", 12.24)), ("sh-r2", W("s1", 14.54))]), fade_out("#sh", end("s1"))])),
+     "\n".join([fade_in("#sh", sh0, y=-20), reveal_rows("sh", [("sh-r1", W("s1", 10.16)), ("sh-r2", W("s1", 14.54))]), fade_out("#sh", end("s1"))])),
     (clip("pr", pr0, end("s3") + 0.55 - pr0, price_rows, cls="widget", style="top:230px"),
-     "\n".join([fade_in("#pr", pr0, y=-20), reveal_rows("pr", [("pr-r1", W("s2", 18.86)), ("pr-r2", W("s3", 23.86)), ("pr-r3", W("s3", 25.48))]),
+     "\n".join([fade_in("#pr", pr0, y=-20), reveal_rows("pr", [("pr-r1", W("s2", 18.46)), ("pr-r2", W("s3", 23.86)), ("pr-r3", W("s3", 25.48))]),
                  fade_out("#pr", end("s3") + 0.55)])),
 ])
 
@@ -308,6 +309,16 @@ cam.append(f'      tl.fromTo("#cam", {{ scale: 1.0 }}, {{ scale: 1.06, duration:
 VIP_IN, VIP_OUT = vip0 - 0.1, end("v1")
 cutaway = (f'      <video id="vipcut" class="clip" src="assets/vip.mp4" data-start="{fr(VIP_IN)}" data-duration="{fr(VIP_OUT - VIP_IN)}" '
            f'data-media-start="1.5" data-track-index="8" muted playsinline style="position:absolute;left:0;top:-130px;width:1080px;height:2367px;object-fit:cover;object-position:50% 0%;z-index:8"></video>')
+# clear close-up of the checkout screen replaces the blown-out phone shots (his voice stays from the main take)
+CK_END = 11.8
+B2_MEDIA = 5.9
+b1 = (st_("s1"), end("s1") - st_("s1"), 0.3)
+b2 = (st_("s2"), CK_END - B2_MEDIA, B2_MEDIA)
+b3 = (fr(b2[0] + b2[1]), end("s3") - fr(b2[0] + b2[1]), CK_END - (end("s3") - fr(b2[0] + b2[1])))
+for i, (t0, d, m) in enumerate((b1, b2, b3)):
+    cutaway += (f'\n      <video id="ck{i + 1}" class="clip ck" src="assets/checkout.mp4" data-start="{fr(t0)}" data-duration="{fr(d)}" '
+                f'data-media-start="{round(m, 3)}" data-track-index="7" muted playsinline></video>')
+cam.append(f'      tl.fromTo(".ck", {{ scale: 1.0 }}, {{ scale: 1.05, duration: {fr(end("s3") - st_("s1"))}, ease: "none", immediateRender: false }}, {st_("s1")});')
 
 FLASH = [(f"flash{i + 1}", st_(sid)) for i, sid in enumerate(["s1", "y1a", "v2", "z1", "c1"])]
 
@@ -362,6 +373,7 @@ open(os.path.join(P, "index.html"), "w").write(f"""<!doctype html>
       #root {{ position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--ground); }}
       #cam {{ position: absolute; inset: 0; transform-origin: 50% 45%; }}
       #cam video {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }}
+      .ck {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; z-index: 1; transform-origin: 50% 40%; }}
     </style>
   </head>
   <body>

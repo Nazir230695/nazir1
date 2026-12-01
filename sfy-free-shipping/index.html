@@ -24,6 +24,7 @@
       #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--ground); }
       #cam { position: absolute; inset: 0; transform-origin: 50% 45%; }
       #cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .ck { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; z-index: 1; transform-origin: 50% 40%; }
     </style>
   </head>
   <body>
@@ -43,6 +44,9 @@
         <video id="c1" class="clip seg" src="assets/raw.mp4" data-start="51.8" data-duration="3.9665" data-media-start="53.4333" data-track-index="1" data-has-audio="true" data-volume="1" playsinline></video>
       </div>
       <video id="vipcut" class="clip" src="assets/vip.mp4" data-start="38.7" data-duration="2.2333" data-media-start="1.5" data-track-index="8" muted playsinline style="position:absolute;left:0;top:-130px;width:1080px;height:2367px;object-fit:cover;object-position:50% 0%;z-index:8"></video>
+      <video id="ck1" class="clip ck" src="assets/checkout.mp4" data-start="8.7" data-duration="6.2333" data-media-start="0.3" data-track-index="7" muted playsinline></video>
+      <video id="ck2" class="clip ck" src="assets/checkout.mp4" data-start="14.9333" data-duration="5.9" data-media-start="5.9" data-track-index="7" muted playsinline></video>
+      <video id="ck3" class="clip ck" src="assets/checkout.mp4" data-start="20.8333" data-duration="3.7667" data-media-start="8.033" data-track-index="7" muted playsinline></video>
       <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="55.7667" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:7"></div>
       <div id="checkout" data-composition-id="checkout" data-composition-src="compositions/checkout.html" data-start="0" data-duration="55.7667" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:8"></div>
       <div id="youth" data-composition-id="youth" data-composition-src="compositions/youth.html" data-start="0" data-duration="55.7667" data-track-index="4" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:9"></div>
@@ -91,6 +95,7 @@
       tl.set("#cam", { scale: 1.0 }, 46.2667);
       tl.set("#cam", { scale: 1.06 }, 51.8);
       tl.fromTo("#cam", { scale: 1.0 }, { scale: 1.06, duration: 4.1, ease: "none", immediateRender: false }, 0);
+      tl.fromTo(".ck", { scale: 1.0 }, { scale: 1.05, duration: 15.9, ease: "none", immediateRender: false }, 8.7);
       tl.to({}, { duration: 55.7667 }, 0);
       window.__timelines["main"] = tl;
     </script>
