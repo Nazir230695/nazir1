@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; 
+      --ink: #ffffff;
+      --muted: rgba(255,255,255,.62);
+      --glass: rgba(18, 19, 22, 0.84);
+      --stroke: rgba(255,255,255,.12);
+      --gold: #f5c542;
+      --ok: #34c759;
+      --font-ui: "Montserrat", sans-serif;
+      --font-num: "Oswald", "League Gothic", sans-serif;
+      --orange: #ee4d2d;
+      --blue: #1f5fff;
+      --yellow: #ffe500;
+ }
+    .widget { position: absolute; left: 50%; width: 640px; margin-left: -320px; padding: 26px 32px; border-radius: 34px;
+      background: var(--glass); border: 1.5px solid var(--stroke); box-shadow: 0 24px 60px rgba(0,0,0,.45);
+      color: var(--ink); font-family: var(--font-ui); }
+    .widget .hd { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 28px; font-weight: 600; color: var(--muted); text-align: center; }
+    .widget .big { margin-top: 6px; text-align: center; font-family: var(--font-num); font-size: 92px; font-weight: 700; color: var(--gold); line-height: 1.05; letter-spacing: .01em; }
+    .pill { display: inline-flex; align-items: center; gap: 12px; padding: 14px 28px; border-radius: 999px;
+      background: #fff; color: #111; font-family: var(--font-ui); font-weight: 800; font-size: 34px; box-shadow: 0 12px 30px rgba(0,0,0,.35); white-space: nowrap; }
+    .pill .no { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%;
+      background: var(--orange); color: #fff; font-family: var(--font-num); font-size: 34px; }
+    .card { position: absolute; left: 50%; width: 470px; margin-left: -235px; padding: 10px; border-radius: 30px; background: #fff;
+      box-shadow: 0 30px 70px rgba(0,0,0,.55); }
+    .card img { display: block; width: 100%; border-radius: 22px; }
+    .tag { position: absolute; right: -34px; top: -46px; padding: 12px 24px 14px; border-radius: 22px; background: var(--orange); color: #fff;
+      font-family: var(--font-num); font-weight: 700; font-size: 66px; line-height: 1; box-shadow: 0 14px 34px rgba(0,0,0,.45); white-space: nowrap; }
+    .tag small { display: block; font-family: var(--font-ui); font-size: 28px; font-weight: 800; letter-spacing: .08em; opacity: .9; margin-bottom: 4px; }
+    .ttl { position: absolute; left: 0; width: 1080px; text-align: center; font-family: var(--font-ui); font-weight: 900; color: #fff;
+      font-size: 84px; line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 4px 6px rgba(0,0,0,.5), 0 10px 34px rgba(0,0,0,.7); }
+    .ttl .bub { display: inline-block; margin-top: 14px; padding: 12px 40px 16px; border-radius: 999px; background: var(--blue); color: var(--yellow);
+      font-size: 96px; text-shadow: none; }
+
+  </style>
+  <div id="root" data-composition-id="total" data-width="1080" data-height="1920">
+    <div id="tt" class="widget clip" data-start="61.6667" data-duration="5.5" data-track-index="0" style="top:760px; width:700px; margin-left:-350px; padding:24px 34px"><div class="hd"><span style="color:#fff;font-weight:800">Total 5 barang</span></div><div id="tt-r0" style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:30px;font-weight:600"><span><b style="color:var(--orange)">1.</b> Washoo Body Wash</span><span style="font-family:var(--font-num);font-size:36px">RM26.89</span></div><div id="tt-r1" style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:30px;font-weight:600"><span><b style="color:var(--orange)">2.</b> Pisau Dagmara</span><span style="font-family:var(--font-num);font-size:36px">RM5.72</span></div><div id="tt-r2" style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:30px;font-weight:600"><span><b style="color:var(--orange)">3.</b> Beg Sukan B.E.G</span><span style="font-family:var(--font-num);font-size:36px">RM18.15</span></div><div id="tt-r3" style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:30px;font-weight:600"><span><b style="color:var(--orange)">4.</b> Jaket Kulit Desince</span><span style="font-family:var(--font-num);font-size:36px">RM33.28</span></div><div id="tt-r4" style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:30px;font-weight:600"><span><b style="color:var(--orange)">5.</b> Buku Solat</span><span style="font-family:var(--font-num);font-size:36px">RM17.90</span></div><div style="height:2px;background:rgba(255,255,255,.25);margin:16px 0 8px"></div><div id="tt-sum" style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:34px;font-weight:800">JUMLAH</span><span class="big" style="font-size:80px;margin:0">RM101.94</span></div><div id="tt-ok" style="margin-top:8px;text-align:center"><span class="pill" style="background:var(--ok);color:#fff;font-size:32px">TAK SAMPAI RM200!</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#tt", { opacity: 0, y: -20, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 61.6667);
+    tl.set(["#tt-r0", "#tt-r1", "#tt-r2", "#tt-r3", "#tt-r4", "#tt-sum", "#tt-ok"], { opacity: 0 }, 61.6333);
+    tl.fromTo("#tt-r0", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 61.9333);
+    tl.fromTo("#tt-r1", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 62.1667);
+    tl.fromTo("#tt-r2", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 62.3667);
+    tl.fromTo("#tt-r3", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 62.6);
+    tl.fromTo("#tt-r4", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 62.8);
+    tl.fromTo("#tt-sum", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 63.1667);
+    tl.fromTo("#tt-ok", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, 63.7333);
+    tl.to("#tt", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 66.9333);
+    window.__timelines["total"] = tl;
+  </script>
+</template>

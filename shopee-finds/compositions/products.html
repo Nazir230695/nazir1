@@ -1,0 +1,78 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; 
+      --ink: #ffffff;
+      --muted: rgba(255,255,255,.62);
+      --glass: rgba(18, 19, 22, 0.84);
+      --stroke: rgba(255,255,255,.12);
+      --gold: #f5c542;
+      --ok: #34c759;
+      --font-ui: "Montserrat", sans-serif;
+      --font-num: "Oswald", "League Gothic", sans-serif;
+      --orange: #ee4d2d;
+      --blue: #1f5fff;
+      --yellow: #ffe500;
+ }
+    .widget { position: absolute; left: 50%; width: 640px; margin-left: -320px; padding: 26px 32px; border-radius: 34px;
+      background: var(--glass); border: 1.5px solid var(--stroke); box-shadow: 0 24px 60px rgba(0,0,0,.45);
+      color: var(--ink); font-family: var(--font-ui); }
+    .widget .hd { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 28px; font-weight: 600; color: var(--muted); text-align: center; }
+    .widget .big { margin-top: 6px; text-align: center; font-family: var(--font-num); font-size: 92px; font-weight: 700; color: var(--gold); line-height: 1.05; letter-spacing: .01em; }
+    .pill { display: inline-flex; align-items: center; gap: 12px; padding: 14px 28px; border-radius: 999px;
+      background: #fff; color: #111; font-family: var(--font-ui); font-weight: 800; font-size: 34px; box-shadow: 0 12px 30px rgba(0,0,0,.35); white-space: nowrap; }
+    .pill .no { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%;
+      background: var(--orange); color: #fff; font-family: var(--font-num); font-size: 34px; }
+    .card { position: absolute; left: 50%; width: 470px; margin-left: -235px; padding: 10px; border-radius: 30px; background: #fff;
+      box-shadow: 0 30px 70px rgba(0,0,0,.55); }
+    .card img { display: block; width: 100%; border-radius: 22px; }
+    .tag { position: absolute; right: -34px; top: -46px; padding: 12px 24px 14px; border-radius: 22px; background: var(--orange); color: #fff;
+      font-family: var(--font-num); font-weight: 700; font-size: 66px; line-height: 1; box-shadow: 0 14px 34px rgba(0,0,0,.45); white-space: nowrap; }
+    .tag small { display: block; font-family: var(--font-ui); font-size: 28px; font-weight: 800; letter-spacing: .08em; opacity: .9; margin-bottom: 4px; }
+    .ttl { position: absolute; left: 0; width: 1080px; text-align: center; font-family: var(--font-ui); font-weight: 900; color: #fff;
+      font-size: 84px; line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 4px 6px rgba(0,0,0,.5), 0 10px 34px rgba(0,0,0,.7); }
+    .ttl .bub { display: inline-block; margin-top: 14px; padding: 12px 40px 16px; border-radius: 999px; background: var(--blue); color: var(--yellow);
+      font-size: 96px; text-shadow: none; }
+
+  </style>
+  <div id="root" data-composition-id="products" data-width="1080" data-height="1920">
+    <div id="pd1-lbl" class=" clip" data-start="3.5667" data-duration="3.2" data-track-index="0" style="position:absolute; left:0; width:1080px; top:250px; text-align:center"><span id="pd1-lbli" class="pill" style="position:relative"><span class="no">1</span><span>Washoo Body Wash</span></span></div>
+    <div id="pd1-card" class="card clip" data-start="4.4333" data-duration="11.9" data-track-index="0" style="top:1150px" data-layout-allow-overflow><img src="assets/img/c1.jpg" alt=""/><div id="pd1-cardt" class="tag"><small>HARGA</small>RM26.89</div></div>
+    <div id="pd2-lbl" class=" clip" data-start="16.4333" data-duration="3.2" data-track-index="0" style="position:absolute; left:0; width:1080px; top:250px; text-align:center"><span id="pd2-lbli" class="pill" style="position:relative"><span class="no">2</span><span>Pisau Dagmara</span></span></div>
+    <div id="pd2-card" class="card clip" data-start="17.2667" data-duration="11.7" data-track-index="0" style="top:1150px" data-layout-allow-overflow><img src="assets/img/c2.jpg" alt=""/><div id="pd2-cardt" class="tag"><small>HARGA</small>RM5.72</div></div>
+    <div id="pd3-lbl" class=" clip" data-start="29.0667" data-duration="3.2" data-track-index="0" style="position:absolute; left:0; width:1080px; top:250px; text-align:center"><span id="pd3-lbli" class="pill" style="position:relative"><span class="no">3</span><span>Beg Sukan B.E.G</span></span></div>
+    <div id="pd3-card" class="card clip" data-start="29.9333" data-duration="9.2" data-track-index="0" style="top:1150px" data-layout-allow-overflow><img src="assets/img/c3.jpg" alt=""/><div id="pd3-cardt" class="tag"><small>HARGA</small>RM18.15</div></div>
+    <div id="pd4-lbl" class=" clip" data-start="39.2333" data-duration="3.2" data-track-index="0" style="position:absolute; left:0; width:1080px; top:250px; text-align:center"><span id="pd4-lbli" class="pill" style="position:relative"><span class="no">4</span><span>Jaket Kulit Desince</span></span></div>
+    <div id="pd4-card" class="card clip" data-start="40.0667" data-duration="7.8667" data-track-index="0" style="top:1150px" data-layout-allow-overflow><img src="assets/img/c4.jpg" alt=""/><div id="pd4-cardt" class="tag"><small>HARGA</small>RM33.28</div></div>
+    <div id="pd5-lbl" class=" clip" data-start="48.0667" data-duration="3.2" data-track-index="0" style="position:absolute; left:0; width:1080px; top:250px; text-align:center"><span id="pd5-lbli" class="pill" style="position:relative"><span class="no">5</span><span>Buku Solat</span></span></div>
+    <div id="pd5-card" class="card clip" data-start="48.9" data-duration="12.6667" data-track-index="0" style="top:1150px" data-layout-allow-overflow><img src="assets/img/c5.jpg" alt=""/><div id="pd5-cardt" class="tag"><small>HARGA</small>RM17.90</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pd1-lbli", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 3.5667);
+    tl.to("#pd1-lbl", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 6.5667);
+    tl.fromTo("#pd1-card", { opacity: 0, y: 160, rotation: -4 }, { opacity: 1, y: 0, rotation: -2, duration: 0.6, ease: "expo.out" }, 4.4333);
+    tl.fromTo("#pd1-cardt", { opacity: 0, scale: 2.2, rotation: 18 }, { opacity: 1, scale: 1, rotation: 6, duration: 0.4, ease: "back.out(2)" }, 4.9667);
+    tl.to("#pd1-card", { y: 900, opacity: 0, duration: 0.35, ease: "power2.in" }, 15.9333);
+    tl.fromTo("#pd2-lbli", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 16.4333);
+    tl.to("#pd2-lbl", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 19.4);
+    tl.fromTo("#pd2-card", { opacity: 0, y: 160, rotation: -4 }, { opacity: 1, y: 0, rotation: -2, duration: 0.6, ease: "expo.out" }, 17.2667);
+    tl.fromTo("#pd2-cardt", { opacity: 0, scale: 2.2, rotation: 18 }, { opacity: 1, scale: 1, rotation: 6, duration: 0.4, ease: "back.out(2)" }, 17.8333);
+    tl.to("#pd2-card", { y: 900, opacity: 0, duration: 0.35, ease: "power2.in" }, 28.6);
+    tl.fromTo("#pd3-lbli", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 29.0667);
+    tl.to("#pd3-lbl", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 32.0667);
+    tl.fromTo("#pd3-card", { opacity: 0, y: 160, rotation: -4 }, { opacity: 1, y: 0, rotation: -2, duration: 0.6, ease: "expo.out" }, 29.9333);
+    tl.fromTo("#pd3-cardt", { opacity: 0, scale: 2.2, rotation: 18 }, { opacity: 1, scale: 1, rotation: 6, duration: 0.4, ease: "back.out(2)" }, 30.4667);
+    tl.to("#pd3-card", { y: 900, opacity: 0, duration: 0.35, ease: "power2.in" }, 38.7333);
+    tl.fromTo("#pd4-lbli", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 39.2333);
+    tl.to("#pd4-lbl", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 42.2);
+    tl.fromTo("#pd4-card", { opacity: 0, y: 160, rotation: -4 }, { opacity: 1, y: 0, rotation: -2, duration: 0.6, ease: "expo.out" }, 40.0667);
+    tl.fromTo("#pd4-cardt", { opacity: 0, scale: 2.2, rotation: 18 }, { opacity: 1, scale: 1, rotation: 6, duration: 0.4, ease: "back.out(2)" }, 40.6333);
+    tl.to("#pd4-card", { y: 900, opacity: 0, duration: 0.35, ease: "power2.in" }, 47.5667);
+    tl.fromTo("#pd5-lbli", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 48.0667);
+    tl.to("#pd5-lbl", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 51.0333);
+    tl.fromTo("#pd5-card", { opacity: 0, y: 160, rotation: -4 }, { opacity: 1, y: 0, rotation: -2, duration: 0.6, ease: "expo.out" }, 48.9);
+    tl.fromTo("#pd5-cardt", { opacity: 0, scale: 2.2, rotation: 18 }, { opacity: 1, scale: 1, rotation: 6, duration: 0.4, ease: "back.out(2)" }, 49.4333);
+    tl.to("#pd5-card", { y: 900, opacity: 0, duration: 0.35, ease: "power2.in" }, 61.2);
+    window.__timelines["products"] = tl;
+  </script>
+</template>

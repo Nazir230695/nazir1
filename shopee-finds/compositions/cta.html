@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; 
+      --ink: #ffffff;
+      --muted: rgba(255,255,255,.62);
+      --glass: rgba(18, 19, 22, 0.84);
+      --stroke: rgba(255,255,255,.12);
+      --gold: #f5c542;
+      --ok: #34c759;
+      --font-ui: "Montserrat", sans-serif;
+      --font-num: "Oswald", "League Gothic", sans-serif;
+      --orange: #ee4d2d;
+      --blue: #1f5fff;
+      --yellow: #ffe500;
+ }
+    .widget { position: absolute; left: 50%; width: 640px; margin-left: -320px; padding: 26px 32px; border-radius: 34px;
+      background: var(--glass); border: 1.5px solid var(--stroke); box-shadow: 0 24px 60px rgba(0,0,0,.45);
+      color: var(--ink); font-family: var(--font-ui); }
+    .widget .hd { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 28px; font-weight: 600; color: var(--muted); text-align: center; }
+    .widget .big { margin-top: 6px; text-align: center; font-family: var(--font-num); font-size: 92px; font-weight: 700; color: var(--gold); line-height: 1.05; letter-spacing: .01em; }
+    .pill { display: inline-flex; align-items: center; gap: 12px; padding: 14px 28px; border-radius: 999px;
+      background: #fff; color: #111; font-family: var(--font-ui); font-weight: 800; font-size: 34px; box-shadow: 0 12px 30px rgba(0,0,0,.35); white-space: nowrap; }
+    .pill .no { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%;
+      background: var(--orange); color: #fff; font-family: var(--font-num); font-size: 34px; }
+    .card { position: absolute; left: 50%; width: 470px; margin-left: -235px; padding: 10px; border-radius: 30px; background: #fff;
+      box-shadow: 0 30px 70px rgba(0,0,0,.55); }
+    .card img { display: block; width: 100%; border-radius: 22px; }
+    .tag { position: absolute; right: -34px; top: -46px; padding: 12px 24px 14px; border-radius: 22px; background: var(--orange); color: #fff;
+      font-family: var(--font-num); font-weight: 700; font-size: 66px; line-height: 1; box-shadow: 0 14px 34px rgba(0,0,0,.45); white-space: nowrap; }
+    .tag small { display: block; font-family: var(--font-ui); font-size: 28px; font-weight: 800; letter-spacing: .08em; opacity: .9; margin-bottom: 4px; }
+    .ttl { position: absolute; left: 0; width: 1080px; text-align: center; font-family: var(--font-ui); font-weight: 900; color: #fff;
+      font-size: 84px; line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 4px 6px rgba(0,0,0,.5), 0 10px 34px rgba(0,0,0,.7); }
+    .ttl .bub { display: inline-block; margin-top: 14px; padding: 12px 40px 16px; border-radius: 999px; background: var(--blue); color: var(--yellow);
+      font-size: 96px; text-shadow: none; }
+
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div id="ct-logo" class="widget clip" data-start="67.2333" data-duration="5.0" data-track-index="0" style="top:1160px; width:700px; margin-left:-350px; padding:10px; border-radius:34px"><img src="assets/img/sfy-logo.jpg" alt="" style="display:block;width:100%;border-radius:24px"/></div>
+    <div id="ct-vip" class="widget clip" data-start="72.2667" data-duration="4.1" data-track-index="0" style="top:1160px;"><div class="hd"><span style="color:#fff;font-weight:800">Shopee<span style="color:#ee4d2d">VIP</span></span></div><div class="big" style="font-size:88px">PERCUMA</div><div style="text-align:center;font-size:32px;font-weight:700">6 bulan pertama</div></div>
+    <div id="ct-rm1" class="widget clip" data-start="76.3667" data-duration="1.6" data-track-index="0" style="top:1160px;"><div class="hd"><span>Bulan seterusnya</span></div><div class="big" style="font-size:100px">RM1 <span style="font-size:44px;color:#fff">/ bulan</span></div></div>
+    <div id="ct-poster" class="widget clip" data-start="78.0333" data-duration="3.6667" data-track-index="0" style="top:1110px; width:380px; margin-left:-190px; padding:10px; border-radius:34px"><img src="assets/img/sfy-poster.jpg" alt="" style="display:block;width:100%;border-radius:24px"/></div>
+    <div id="ct-go" class=" clip" data-start="78.4667" data-duration="3.2333" data-track-index="0" style="position:absolute; left:0; width:1080px; top:1610px; text-align:center"><span id="ct-goi" class="pill" style="position:relative"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#ee4d2d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v5l4.5.9a2 2 0 0 1 1.6 2.3l-.9 5.3A2 2 0 0 1 16.2 20H10l-4-5 1.2-1.2a1.6 1.6 0 0 1 2.1-.1L9 14"/></svg><span>Sign up Shopee For Youth</span></span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ct-logo", { opacity: 0, y: -40, scale: 0.92, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 67.2333);
+    tl.to("#ct-logo", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 72.0);
+    tl.fromTo("#ct-vip", { opacity: 0, y: -20, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 72.2667);
+    tl.to("#ct-vip", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 76.1333);
+    tl.fromTo("#ct-rm1", { opacity: 0, y: -20, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 76.3667);
+    tl.to("#ct-rm1", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 77.7333);
+    tl.fromTo("#ct-poster", { opacity: 0, y: -40, scale: 0.92, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 78.0333);
+    tl.to("#ct-poster", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 81.4667);
+    tl.fromTo("#ct-goi", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 78.4667);
+    tl.to("#ct-go", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 81.4667);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>
