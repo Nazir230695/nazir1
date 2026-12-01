@@ -719,5 +719,16 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "5049a27b-64d3-42ce-87e5-e39cc5757a64",
+      "completedAt": 1796134263848,
+      "output": "/home/user/nazir1/shopee-finds/renders/shopee-finds-final.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }
