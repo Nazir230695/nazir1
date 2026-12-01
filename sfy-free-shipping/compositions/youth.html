@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; 
+      --ink: #ffffff;
+      --muted: rgba(255,255,255,.62);
+      --glass: rgba(18, 19, 22, 0.84);
+      --stroke: rgba(255,255,255,.12);
+      --gold: #f5c542;
+      --ok: #34c759;
+      --font-ui: "Montserrat", sans-serif;
+      --font-num: "Oswald", "League Gothic", sans-serif;
+      --orange: #ee4d2d;
+      --blue: #1f5fff;
+      --yellow: #ffe500;
+ }
+    .widget { position: absolute; left: 50%; width: 640px; margin-left: -320px; padding: 26px 32px; border-radius: 34px;
+      background: var(--glass); border: 1.5px solid var(--stroke); box-shadow: 0 24px 60px rgba(0,0,0,.45);
+      color: var(--ink); font-family: var(--font-ui); }
+    .widget .hd { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 28px; font-weight: 600; color: var(--muted); text-align: center; }
+    .widget .big { margin-top: 6px; text-align: center; font-family: var(--font-num); font-size: 92px; font-weight: 700; color: var(--gold); line-height: 1.05; letter-spacing: .01em; }
+    .pill { display: inline-flex; align-items: center; gap: 12px; padding: 14px 28px; border-radius: 999px;
+      background: #fff; color: #111; font-family: var(--font-ui); font-weight: 800; font-size: 34px; box-shadow: 0 12px 30px rgba(0,0,0,.35); white-space: nowrap; }
+    .pill .no { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%;
+      background: var(--orange); color: #fff; font-family: var(--font-num); font-size: 34px; }
+    .card { position: absolute; left: 50%; width: 470px; margin-left: -235px; padding: 10px; border-radius: 30px; background: #fff;
+      box-shadow: 0 30px 70px rgba(0,0,0,.55); }
+    .card img { display: block; width: 100%; border-radius: 22px; }
+    .tag { position: absolute; right: -34px; top: -46px; padding: 12px 24px 14px; border-radius: 22px; background: var(--orange); color: #fff;
+      font-family: var(--font-num); font-weight: 700; font-size: 66px; line-height: 1; box-shadow: 0 14px 34px rgba(0,0,0,.45); white-space: nowrap; }
+    .tag small { display: block; font-family: var(--font-ui); font-size: 28px; font-weight: 800; letter-spacing: .08em; opacity: .9; margin-bottom: 4px; }
+    .ttl { position: absolute; left: 0; width: 1080px; text-align: center; font-family: var(--font-ui); font-weight: 900; color: #fff;
+      font-size: 84px; line-height: 1; letter-spacing: .02em; text-transform: uppercase; text-shadow: 0 4px 6px rgba(0,0,0,.5), 0 10px 34px rgba(0,0,0,.7); }
+    .ttl .bub { display: inline-block; margin-top: 14px; padding: 12px 40px 16px; border-radius: 999px; background: var(--blue); color: var(--yellow);
+      font-size: 96px; text-shadow: none; }
+
+  </style>
+  <div id="root" data-composition-id="youth" data-width="1080" data-height="1920">
+    <div id="yt-logo" class="widget clip" data-start="25.2" data-duration="4.8667" data-track-index="0" style="top:860px; width:700px; margin-left:-350px; padding:10px; border-radius:34px"><img src="assets/img/sfy-logo.jpg" alt="" style="display:block;width:100%;border-radius:24px"/></div>
+    <div id="yt-age" class=" clip" data-start="30.0667" data-duration="2.0" data-track-index="0" style="position:absolute; left:0; width:1080px; top:900px; text-align:center"><span id="yt-agei" class="pill" style="position:relative"><svg viewBox="0 0 24 24" width="30" height="30" fill="#f5c542"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><span>Umur 18–24 · Gen Z</span></span></div>
+    <div id="yt-untung" class=" clip" data-start="32.1667" data-duration="3.2667" data-track-index="0" style="position:absolute; left:0; width:1080px; top:900px; text-align:center"><span id="yt-untungi" class="pill" style="position:relative"><svg viewBox="0 0 24 24" width="30" height="30" fill="#f5c542"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><span>Sangat-sangat untung!</span></span></div>
+    <div id="yt-reg" class=" clip" data-start="35.5333" data-duration="3.2667" data-track-index="0" style="position:absolute; left:0; width:1080px; top:900px; text-align:center"><span id="yt-regi" class="pill" style="position:relative"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.8 4.8L19.5 7"/></svg><span>Register Shopee For Youth</span></span></div>
+    <div id="yt-vip" class="widget clip" data-start="38.8" data-duration="2.1333" data-track-index="0" style="top:1440px;"><div class="hd"><span style="color:#fff;font-weight:800">Shopee<span style="color:#ee4d2d">VIP</span></span></div><div class="big" style="font-size:88px">PERCUMA</div><div style="text-align:center;font-size:32px;font-weight:700">6 bulan pertama</div></div>
+    <div id="yt-rm1" class="widget clip" data-start="42.8333" data-duration="3.4333" data-track-index="0" style="top:860px;"><div class="hd"><span>Lepas 6 bulan</span></div><div class="big" style="font-size:100px">RM1 <span style="font-size:44px;color:#fff">/ bulan</span></div></div>
+    <div id="yt-zus" class="widget clip" data-start="49.1667" data-duration="2.6333" data-track-index="0" style="top:860px;"><div class="hd"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#f5c542" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1.4 12H7.4z"/><path d="M5 8h14M9 4h6l1 4H8z"/></svg><span>Belanja RM200 di Shopee</span></div><div class="big" style="font-size:90px">FREE</div><div style="text-align:center;font-size:34px;font-weight:800">ZUS Coffee</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#yt-logo", { opacity: 0, y: -40, scale: 0.92, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 25.2);
+    tl.to("#yt-logo", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 29.8333);
+    tl.fromTo("#yt-agei", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 30.0667);
+    tl.to("#yt-age", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 31.8333);
+    tl.fromTo("#yt-untungi", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 32.1667);
+    tl.to("#yt-untung", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 35.2);
+    tl.fromTo("#yt-regi", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 35.5333);
+    tl.to("#yt-reg", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 38.5667);
+    tl.fromTo("#yt-vip", { opacity: 0, y: -20, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 38.8);
+    tl.to("#yt-vip", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 40.7);
+    tl.fromTo("#yt-rm1", { opacity: 0, y: -20, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 42.8333);
+    tl.to("#yt-rm1", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 46.0333);
+    tl.fromTo("#yt-zus", { opacity: 0, y: -20, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 49.1667);
+    tl.to("#yt-zus", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 51.5667);
+    window.__timelines["youth"] = tl;
+  </script>
+</template>

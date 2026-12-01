@@ -1,0 +1,992 @@
+[
+{
+"text": "Sabun",
+"start": 0.0,
+"end": 0.42,
+"p": 0.57
+},
+{
+"text": "kat",
+"start": 0.42,
+"end": 0.58,
+"p": 0.9
+},
+{
+"text": "rumah",
+"start": 0.58,
+"end": 0.8,
+"p": 1.0
+},
+{
+"text": "kalau",
+"start": 0.8,
+"end": 1.08,
+"p": 0.95
+},
+{
+"text": "nak",
+"start": 1.08,
+"end": 1.24,
+"p": 1.0
+},
+{
+"text": "habis,",
+"start": 1.24,
+"end": 1.5,
+"p": 0.89
+},
+{
+"text": "hampa",
+"start": 1.5,
+"end": 1.66,
+"p": 0.62
+},
+{
+"text": "jangan",
+"start": 1.66,
+"end": 1.78,
+"p": 1.0
+},
+{
+"text": "risau.",
+"start": 1.78,
+"end": 2.24,
+"p": 1.0
+},
+{
+"text": "Tak",
+"start": 2.34,
+"end": 2.66,
+"p": 1.0
+},
+{
+"text": "payah",
+"start": 2.66,
+"end": 2.8,
+"p": 0.98
+},
+{
+"text": "nak",
+"start": 2.8,
+"end": 2.94,
+"p": 1.0
+},
+{
+"text": "start",
+"start": 2.94,
+"end": 3.14,
+"p": 1.0
+},
+{
+"text": "motor",
+"start": 3.14,
+"end": 3.4,
+"p": 1.0
+},
+{
+"text": "pergi",
+"start": 3.4,
+"end": 3.62,
+"p": 1.0
+},
+{
+"text": "kedai.",
+"start": 3.62,
+"end": 4.0,
+"p": 1.0
+},
+{
+"text": "Ni,",
+"start": 4.12,
+"end": 4.26,
+"p": 0.89
+},
+{
+"text": "hampa",
+"start": 4.3,
+"end": 4.4,
+"p": 1.0
+},
+{
+"text": "beli",
+"start": 4.4,
+"end": 4.68,
+"p": 1.0
+},
+{
+"text": "kat",
+"start": 4.68,
+"end": 4.78,
+"p": 1.0
+},
+{
+"text": "Shopee",
+"start": 4.78,
+"end": 5.18,
+"p": 0.99
+},
+{
+"text": "je.",
+"start": 5.18,
+"end": 5.3,
+"p": 0.92
+},
+{
+"text": "Yang",
+"start": 5.3,
+"end": 5.44,
+"p": 1.0
+},
+{
+"text": "bestnya",
+"start": 5.44,
+"end": 5.84,
+"p": 0.83
+},
+{
+"text": "kat",
+"start": 5.84,
+"end": 6.0,
+"p": 1.0
+},
+{
+"text": "Shopee",
+"start": 6.0,
+"end": 6.38,
+"p": 1.0
+},
+{
+"text": "ni,",
+"start": 6.38,
+"end": 6.42,
+"p": 1.0
+},
+{
+"text": "hampa",
+"start": 6.5,
+"end": 6.64,
+"p": 1.0
+},
+{
+"text": "tengok",
+"start": 6.64,
+"end": 6.86,
+"p": 1.0
+},
+{
+"text": "lah.",
+"start": 6.86,
+"end": 7.0,
+"p": 0.55
+},
+{
+"text": "Harga",
+"start": 7.02,
+"end": 7.28,
+"p": 0.96
+},
+{
+"text": "dia",
+"start": 7.28,
+"end": 7.54,
+"p": 0.99
+},
+{
+"text": "memang",
+"start": 7.54,
+"end": 7.74,
+"p": 1.0
+},
+{
+"text": "berbaloi",
+"start": 7.74,
+"end": 8.42,
+"p": 0.99
+},
+{
+"text": "lah.",
+"start": 8.42,
+"end": 8.58,
+"p": 0.75
+},
+{
+"text": "Dia",
+"start": 9.36,
+"end": 9.76,
+"p": 1.0
+},
+{
+"text": "ada",
+"start": 9.76,
+"end": 10.16,
+"p": 0.99
+},
+{
+"text": "free",
+"start": 10.16,
+"end": 10.42,
+"p": 1.0
+},
+{
+"text": "shipping",
+"start": 10.42,
+"end": 10.82,
+"p": 1.0
+},
+{
+"text": "tau.",
+"start": 10.82,
+"end": 11.06,
+"p": 0.94
+},
+{
+"text": "Nampak?",
+"start": 11.24,
+"end": 11.64,
+"p": 0.83
+},
+{
+"text": "Kalau",
+"start": 11.82,
+"end": 12.08,
+"p": 0.96
+},
+{
+"text": "hampa",
+"start": 12.08,
+"end": 12.24,
+"p": 0.99
+},
+{
+"text": "join",
+"start": 12.24,
+"end": 12.44,
+"p": 0.55
+},
+{
+"text": "ShopeeVIP,",
+"start": 12.44,
+"end": 13.52,
+"p": 0.79
+},
+{
+"text": "free",
+"start": 13.68,
+"end": 13.84,
+"p": 1.0
+},
+{
+"text": "shipping.",
+"start": 13.84,
+"end": 14.16,
+"p": 1.0
+},
+{
+"text": "Kalau",
+"start": 14.24,
+"end": 14.34,
+"p": 0.99
+},
+{
+"text": "tak,",
+"start": 14.34,
+"end": 14.52,
+"p": 1.0
+},
+{
+"text": "hampa",
+"start": 14.54,
+"end": 14.64,
+"p": 0.78
+},
+{
+"text": "kena",
+"start": 14.64,
+"end": 14.74,
+"p": 1.0
+},
+{
+"text": "bayar",
+"start": 14.74,
+"end": 14.92,
+"p": 0.99
+},
+{
+"text": "RM5",
+"start": 14.92,
+"end": 15.2,
+"p": 0.92
+},
+{
+"text": "lebih.",
+"start": 15.2,
+"end": 15.44,
+"p": 0.93
+},
+{
+"text": "Ha,",
+"start": 15.88,
+"end": 16.06,
+"p": 0.68
+},
+{
+"text": "mengarut",
+"start": 16.08,
+"end": 16.46,
+"p": 0.94
+},
+{
+"text": "dah.",
+"start": 16.46,
+"end": 16.56,
+"p": 0.52
+},
+{
+"text": "Lepas",
+"start": 16.82,
+"end": 17.22,
+"p": 1.0
+},
+{
+"text": "tu,",
+"start": 17.22,
+"end": 17.32,
+"p": 1.0
+},
+{
+"text": "hampa",
+"start": 17.4,
+"end": 17.46,
+"p": 1.0
+},
+{
+"text": "tengok",
+"start": 17.46,
+"end": 17.62,
+"p": 1.0
+},
+{
+"text": "total",
+"start": 17.62,
+"end": 17.82,
+"p": 1.0
+},
+{
+"text": "dia",
+"start": 17.82,
+"end": 18.16,
+"p": 1.0
+},
+{
+"text": "ni.",
+"start": 18.16,
+"end": 18.28,
+"p": 1.0
+},
+{
+"text": "Harga",
+"start": 18.46,
+"end": 18.86,
+"p": 1.0
+},
+{
+"text": "asal",
+"start": 18.86,
+"end": 19.16,
+"p": 0.99
+},
+{
+"text": "RM49,",
+"start": 19.16,
+"end": 19.74,
+"p": 0.99
+},
+{
+"text": "tapi",
+"start": 19.94,
+"end": 20.2,
+"p": 1.0
+},
+{
+"text": "dengan",
+"start": 20.2,
+"end": 20.54,
+"p": 1.0
+},
+{
+"text": "ShopeeVIP",
+"start": 20.54,
+"end": 21.42,
+"p": 1.0
+},
+{
+"text": "yang",
+"start": 21.42,
+"end": 21.66,
+"p": 0.66
+},
+{
+"text": "pun",
+"start": 21.66,
+"end": 21.76,
+"p": 0.46
+},
+{
+"text": "jimat",
+"start": 21.76,
+"end": 22.08,
+"p": 0.99
+},
+{
+"text": "banyak",
+"start": 22.08,
+"end": 22.36,
+"p": 0.53
+},
+{
+"text": "tau.",
+"start": 22.36,
+"end": 22.62,
+"p": 0.69
+},
+{
+"text": "Last",
+"start": 22.84,
+"end": 23.24,
+"p": 0.91
+},
+{
+"text": "kali",
+"start": 23.24,
+"end": 23.44,
+"p": 0.88
+},
+{
+"text": "hampa",
+"start": 23.44,
+"end": 23.66,
+"p": 0.97
+},
+{
+"text": "dapat",
+"start": 23.66,
+"end": 23.86,
+"p": 1.0
+},
+{
+"text": "RM26",
+"start": 23.86,
+"end": 24.44,
+"p": 0.98
+},
+{
+"text": ".89.",
+"start": 24.44,
+"end": 25.06,
+"p": 0.92
+},
+{
+"text": "Banyak",
+"start": 25.48,
+"end": 25.88,
+"p": 1.0
+},
+{
+"text": "jimat",
+"start": 25.88,
+"end": 26.28,
+"p": 0.98
+},
+{
+"text": "dia.",
+"start": 26.28,
+"end": 26.4,
+"p": 1.0
+},
+{
+"text": "ni",
+"start": 26.4,
+"end": 27.32,
+"p": 0.21
+},
+{
+"text": "khas",
+"start": 27.32,
+"end": 28.62,
+"p": 0.97
+},
+{
+"text": "untuk",
+"start": 28.62,
+"end": 28.8,
+"p": 1.0
+},
+{
+"text": "Shopee",
+"start": 28.8,
+"end": 29.48,
+"p": 0.98
+},
+{
+"text": "for",
+"start": 29.48,
+"end": 29.66,
+"p": 0.65
+},
+{
+"text": "youth,",
+"start": 29.66,
+"end": 29.94,
+"p": 0.4
+},
+{
+"text": "kalau",
+"start": 30.08,
+"end": 30.32,
+"p": 1.0
+},
+{
+"text": "ampun",
+"start": 30.32,
+"end": 30.52,
+"p": 0.52
+},
+{
+"text": "register",
+"start": 30.52,
+"end": 30.86,
+"p": 1.0
+},
+{
+"text": "Shopee",
+"start": 30.86,
+"end": 31.44,
+"p": 1.0
+},
+{
+"text": "for",
+"start": 31.44,
+"end": 31.6,
+"p": 1.0
+},
+{
+"text": "youth,",
+"start": 31.6,
+"end": 31.78,
+"p": 1.0
+},
+{
+"text": "umur",
+"start": 31.84,
+"end": 32.2,
+"p": 1.0
+},
+{
+"text": "18",
+"start": 32.2,
+"end": 32.46,
+"p": 1.0
+},
+{
+"text": "hingga",
+"start": 32.46,
+"end": 32.8,
+"p": 0.66
+},
+{
+"text": "24",
+"start": 32.8,
+"end": 33.08,
+"p": 1.0
+},
+{
+"text": "Gen",
+"start": 33.08,
+"end": 33.58,
+"p": 0.04
+},
+{
+"text": "Z,",
+"start": 33.58,
+"end": 33.76,
+"p": 0.99
+},
+{
+"text": "memang",
+"start": 33.86,
+"end": 34.04,
+"p": 1.0
+},
+{
+"text": "sangat",
+"start": 34.04,
+"end": 34.38,
+"p": 1.0
+},
+{
+"text": "-sangat",
+"start": 34.38,
+"end": 34.64,
+"p": 0.99
+},
+{
+"text": "untung,",
+"start": 34.64,
+"end": 35.0,
+"p": 1.0
+},
+{
+"text": "pasal",
+"start": 35.0,
+"end": 35.18,
+"p": 0.96
+},
+{
+"text": "saya",
+"start": 35.18,
+"end": 35.32,
+"p": 0.22
+},
+{
+"text": "pun",
+"start": 35.32,
+"end": 35.44,
+"p": 0.7
+},
+{
+"text": "tengah",
+"start": 35.44,
+"end": 36.42,
+"p": 0.94
+},
+{
+"text": "ada",
+"start": 36.42,
+"end": 36.56,
+"p": 1.0
+},
+{
+"text": "diskaun",
+"start": 36.56,
+"end": 37.0,
+"p": 0.89
+},
+{
+"text": "sekarang",
+"start": 37.0,
+"end": 37.2,
+"p": 1.0
+},
+{
+"text": "kalau",
+"start": 37.2,
+"end": 37.52,
+"p": 0.1
+},
+{
+"text": "ampun",
+"start": 37.52,
+"end": 37.68,
+"p": 0.96
+},
+{
+"text": "join,",
+"start": 37.68,
+"end": 37.96,
+"p": 0.96
+},
+{
+"text": "register",
+"start": 38.1,
+"end": 38.76,
+"p": 1.0
+},
+{
+"text": "untuk",
+"start": 38.76,
+"end": 39.2,
+"p": 1.0
+},
+{
+"text": "Shopee",
+"start": 39.2,
+"end": 39.68,
+"p": 1.0
+},
+{
+"text": "for",
+"start": 39.68,
+"end": 39.86,
+"p": 1.0
+},
+{
+"text": "youth,",
+"start": 39.86,
+"end": 40.16,
+"p": 1.0
+},
+{
+"text": "ampun",
+"start": 40.26,
+"end": 40.54,
+"p": 0.97
+},
+{
+"text": "free",
+"start": 40.54,
+"end": 40.88,
+"p": 0.99
+},
+{
+"text": "6",
+"start": 40.88,
+"end": 41.18,
+"p": 0.82
+},
+{
+"text": "bulan",
+"start": 41.18,
+"end": 41.56,
+"p": 1.0
+},
+{
+"text": "Shopee",
+"start": 41.56,
+"end": 41.96,
+"p": 1.0
+},
+{
+"text": "VIP",
+"start": 41.96,
+"end": 42.22,
+"p": 1.0
+},
+{
+"text": "tau",
+"start": 42.22,
+"end": 42.68,
+"p": 0.98
+},
+{
+"text": "selepas",
+"start": 42.68,
+"end": 43.68,
+"p": 0.98
+},
+{
+"text": "habis",
+"start": 43.68,
+"end": 43.88,
+"p": 0.95
+},
+{
+"text": "6",
+"start": 43.88,
+"end": 44.1,
+"p": 1.0
+},
+{
+"text": "bulan,",
+"start": 44.1,
+"end": 44.56,
+"p": 1.0
+},
+{
+"text": "bulan",
+"start": 44.56,
+"end": 45.2,
+"p": 1.0
+},
+{
+"text": "berikutnya,",
+"start": 45.2,
+"end": 45.78,
+"p": 1.0
+},
+{
+"text": "hanya",
+"start": 45.8,
+"end": 46.04,
+"p": 1.0
+},
+{
+"text": "banyak",
+"start": 46.04,
+"end": 46.3,
+"p": 0.54
+},
+{
+"text": "RM1",
+"start": 46.3,
+"end": 46.84,
+"p": 0.95
+},
+{
+"text": "je",
+"start": 46.84,
+"end": 46.94,
+"p": 0.92
+},
+{
+"text": "memang",
+"start": 46.94,
+"end": 47.2,
+"p": 0.98
+},
+{
+"text": "berbaloi,",
+"start": 47.2,
+"end": 47.9,
+"p": 0.99
+},
+{
+"text": "lepas",
+"start": 48.02,
+"end": 48.16,
+"p": 1.0
+},
+{
+"text": "tu",
+"start": 48.16,
+"end": 48.32,
+"p": 0.99
+},
+{
+"text": "kalau",
+"start": 48.32,
+"end": 48.5,
+"p": 0.99
+},
+{
+"text": "ampun",
+"start": 48.5,
+"end": 48.82,
+"p": 0.77
+},
+{
+"text": "berbelanja",
+"start": 48.82,
+"end": 49.84,
+"p": 1.0
+},
+{
+"text": "dekat",
+"start": 49.84,
+"end": 50.18,
+"p": 1.0
+},
+{
+"text": "Shopee",
+"start": 50.18,
+"end": 50.84,
+"p": 1.0
+},
+{
+"text": "sebanyak",
+"start": 50.84,
+"end": 51.18,
+"p": 0.97
+},
+{
+"text": "RM200,",
+"start": 51.18,
+"end": 51.68,
+"p": 1.0
+},
+{
+"text": "ampun",
+"start": 52.02,
+"end": 52.28,
+"p": 1.0
+},
+{
+"text": "dapat",
+"start": 52.28,
+"end": 52.5,
+"p": 1.0
+},
+{
+"text": "free",
+"start": 52.5,
+"end": 52.84,
+"p": 1.0
+},
+{
+"text": "ZOOS",
+"start": 52.84,
+"end": 53.24,
+"p": 0.66
+},
+{
+"text": "lagi,",
+"start": 53.24,
+"end": 53.36,
+"p": 0.98
+},
+{
+"text": "nak",
+"start": 53.5,
+"end": 53.98,
+"p": 1.0
+},
+{
+"text": "dapat",
+"start": 53.98,
+"end": 54.24,
+"p": 1.0
+},
+{
+"text": "channel",
+"start": 54.24,
+"end": 54.44,
+"p": 0.96
+},
+{
+"text": "sign",
+"start": 54.44,
+"end": 54.7,
+"p": 0.45
+},
+{
+"text": "up",
+"start": 54.7,
+"end": 54.86,
+"p": 0.98
+},
+{
+"text": "Sekarang",
+"start": 54.86,
+"end": 55.34,
+"p": 0.73
+},
+{
+"text": "aku",
+"start": 55.34,
+"end": 55.42,
+"p": 0.27
+},
+{
+"text": "syok",
+"start": 55.42,
+"end": 55.82,
+"p": 0.37
+},
+{
+"text": "you",
+"start": 55.82,
+"end": 55.9,
+"p": 0.43
+},
+{
+"text": "for",
+"start": 55.9,
+"end": 56.06,
+"p": 0.65
+},
+{
+"text": "you",
+"start": 56.06,
+"end": 56.2,
+"p": 1.0
+}
+]
