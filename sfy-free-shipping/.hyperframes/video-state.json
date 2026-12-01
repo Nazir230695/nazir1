@@ -210,7 +210,6 @@
         {
           "id": "e8fa3435-66d3-4327-b32e-2f144bb619c0",
           "scope": "project",
-          "report": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/checks/e8fa3435-66d3-4327-b32e-2f144bb619c0.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -240,14 +239,15 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         }
       ],
       "64255a89-efda-4f22-aef7-bccbe8b7ea2a": [
         {
           "id": "5eaa2cde-d6eb-401b-aade-3be394ec8031",
           "scope": "project",
-          "report": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/checks/5eaa2cde-d6eb-401b-aade-3be394ec8031.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -277,7 +277,9 @@
           "revision": "64255a89-efda-4f22-aef7-bccbe8b7ea2a",
           "inputFingerprint": "1cee6d14414de3b3a6cad542b3ba5f8d7217128972550aeb0e07d3737faf7914",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         }
       ],
       "c8a46cba-f7f3-40eb-bb76-15e4400ca884": [
@@ -366,7 +368,6 @@
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-0",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-00-at-1.8s.png",
           "time": 1.8,
           "metadata": {
             "width": 1080,
@@ -381,12 +382,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-1",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-01-at-6s.png",
           "time": 6,
           "metadata": {
             "width": 1080,
@@ -401,12 +403,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-2",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-02-at-12.5s.png",
           "time": 12.5,
           "metadata": {
             "width": 1080,
@@ -421,12 +424,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-3",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-03-at-14.5s.png",
           "time": 14.5,
           "metadata": {
             "width": 1080,
@@ -441,12 +445,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-4",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-04-at-19s.png",
           "time": 19,
           "metadata": {
             "width": 1080,
@@ -461,12 +466,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-5",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-05-at-23.8s.png",
           "time": 23.8,
           "metadata": {
             "width": 1080,
@@ -481,12 +487,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-6",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-06-at-30s.png",
           "time": 30,
           "metadata": {
             "width": 1080,
@@ -501,12 +508,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-7",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-07-at-33s.png",
           "time": 33,
           "metadata": {
             "width": 1080,
@@ -521,12 +529,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-8",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-08-at-38.5s.png",
           "time": 38.5,
           "metadata": {
             "width": 1080,
@@ -541,12 +550,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-9",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-09-at-44s.png",
           "time": 44,
           "metadata": {
             "width": 1080,
@@ -561,12 +571,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-10",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-10-at-49.5s.png",
           "time": 49.5,
           "metadata": {
             "width": 1080,
@@ -581,12 +592,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-11",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-11-at-53.5s.png",
           "time": 53.5,
           "metadata": {
             "width": 1080,
@@ -601,12 +613,13 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "674e3381-a1cb-4f72-9d2d-e9690d5ddb58-12",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/de67c643-fbd7-4609-934c-b96df9b2f1e8/frame-12-at-55.517s.png",
           "time": 55.517,
           "metadata": {
             "width": 1080,
@@ -621,14 +634,15 @@
           "revision": "c4a0d865-a404-4465-abae-4230ff91cfea",
           "inputFingerprint": "76eb278488e7b060da7ab7f93acb3739c2f8fb30688a5fafbdf2a2b3cc253ea0",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         }
       ],
       "64255a89-efda-4f22-aef7-bccbe8b7ea2a": [
         {
           "scope": "full",
           "id": "6215959d-1cc3-42ac-bcb0-0b5c794df0b1-0",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/e6363015-7eb9-48e4-9af9-6ad87f95e618/frame-00-at-39.8s.png",
           "time": 39.8,
           "metadata": {
             "width": 1080,
@@ -643,12 +657,13 @@
           "revision": "64255a89-efda-4f22-aef7-bccbe8b7ea2a",
           "inputFingerprint": "1cee6d14414de3b3a6cad542b3ba5f8d7217128972550aeb0e07d3737faf7914",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         },
         {
           "scope": "full",
           "id": "6215959d-1cc3-42ac-bcb0-0b5c794df0b1-1",
-          "image": "/home/user/nazir1/sfy-free-shipping/.hyperframes/artifacts/snapshots/e6363015-7eb9-48e4-9af9-6ad87f95e618/frame-01-at-55.517s.png",
           "time": 55.517,
           "metadata": {
             "width": 1080,
@@ -663,7 +678,9 @@
           "revision": "64255a89-efda-4f22-aef7-bccbe8b7ea2a",
           "inputFingerprint": "1cee6d14414de3b3a6cad542b3ba5f8d7217128972550aeb0e07d3737faf7914",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ba372220-71d8-4a55-88fc-6ba81124a510"
         }
       ],
       "c8a46cba-f7f3-40eb-bb76-15e4400ca884": [
@@ -710,5 +727,18 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "ba372220-71d8-4a55-88fc-6ba81124a510",
+      "completedAt": 1796135505683,
+      "output": "/home/user/nazir1/sfy-free-shipping/renders/sfy-free-shipping-final.mp4",
+      "status": "completed",
+      "revision": "c8a46cba-f7f3-40eb-bb76-15e4400ca884"
+    },
+    "retainedRevisions": [
+      "c8a46cba-f7f3-40eb-bb76-15e4400ca884"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
